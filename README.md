@@ -2,7 +2,7 @@
 
 Projeto front-end desenvolvido utilizando **HTML puro** e **CSS puro**, com foco em **estrutura semântica**, **organização de formulários** e **design limpo**, simulando uma página de solicitação de orçamento para uma agência de viagens.
 
-## 📸 Preview do Projeto
+ 📸 Preview do Projeto
 
 ## Vercel: https://viagens-azure.vercel.app/
 
