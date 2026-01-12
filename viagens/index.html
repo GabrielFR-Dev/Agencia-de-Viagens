@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Raleway:wght@200;300&amp;display=swap">
+    <title>D.A.D VIAGENS</title>
+</head>
+<body>  
+    <header>
+        <div class="container-topo limita-largura">
+            <img src="imagens/local-logo.png" alt="LOGO">
+            <p>Agência de Viagem</p>
+        </div>
+    </header> 
+
+
+    <main>
+        <section class="area-formulario">
+            <div class="container-formulario limita-largura">
+                
+                <div class="topo-formulario">
+                    <img src="imagens/aviao.png" alt="Aviao">
+                    <h1>Solicite um orçamento</h1>
+                </div>
+                
+                
+                <div class="conteudo-formulario">
+                    <h2>Informe seus dados</h2>
+
+                    <form method="post" action="https://www.devmedia.com.br/codigos/missao/front-end/agencia-de-viagens/">
+                        <label><span>Nome</span></label>
+                        <input type="text" name="nome" placeholder="Nome completo" required >
+                        
+                        <label><span>Email</span></label>
+                        <input type="email" name="email" placeholder="Email para contato" required >
+                    
+                        <label><span>Celular</span></label>
+                        <input type="tel" name="celular" placeholder="(xx) xxxxx-xxxx" required>
+
+                        <div class="formulario-campo-duplo">
+                            <div class="campo-duplo">
+                                <label for="ida"><span>Data da ida</span></label>
+                                <input id="ida" type="date" name="partida" required>
+                            </div>
+                            <div class="campo-duplo">
+                                <label for="volta"><span>Data da volta</span></label>
+                                <input id="volta" type="date" name="chegada" required>
+                            </div>
+                        </div>
+                        <div class="formulario-campo-duplo">
+                            <div class="campo-duplo">
+                                <label for="origem"><span>Origem</span></label>
+                                <select id="origem" name="origem" required>
+                                    <option selected>Partindo de</option>
+                                    <option value="AM">Amazonas</option>
+                                    <option value="RJ">Rio de Janeiro</option>
+                                    <option value="SP">São Paulo</option>
+                                    <option value="GO">Goias</option>
+                                    <option value="MA">Maranhão</option>
+                                </select>
+                            </div>
+                            <div class="campo-duplo">
+                                <label for="destino"><span>Destino</span></label>
+                                <select id="destino" name="destino" required>
+                                    <option selected>Indo para</option>
+                                    <option value="AM">Amazonas</option>
+                                    <option value="RJ">Rio de Janeiro</option>
+                                    <option value="SP">São Paulo</option>
+                                    <option value="GO">Goias</option>
+                                    <option value="MA">Maranhão</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                         <label><span>Quarto com cama infaltil?</span></label>
+                        <div class="container-selecao">
+                           
+                            <div>
+                                <input type="radio" name="infantil" id="sim" value="sim" required>
+                                <label for="sim">Sim</label>
+                            </div>
+                            <div>
+                                <input type="radio" name="infantil" id="nao" value="nao" required>
+                                <label for="nao">Não</label>
+                            </div>
+                        </div>
+
+                        <label><span>Preferências da hospedagem</span></label>
+                        <div class="container-selecao">
+
+                            <div>
+                                <input type="checkbox" name="preferencias[]" id="piscina" value="piscina">
+                                <label for="piscina">Piscina</label>
+                            </div>
+                            
+                            <div>
+                                <input type="checkbox" name="preferencias[]" id="garagem" value="garagem">
+                                <label for="garagem">Garagem</label>
+                            </div>
+                            <div>
+                                <input type="checkbox" name="preferencias[]" id="wi-fi" value="wi-fi">
+                                <label for="wi-fi">Wi-Fi</label>
+                            </div>
+                            <div class="preferencias campo-marcacao">
+                                <input type="checkbox" name="preferencias[]" id="suite" value="suite">
+                                <label for="suite">Suite</label>
+                            </div>
+                        
+                        </div>
+
+                        <button type="submit">Solicitar orçamento</button>
+                    </form>
+                       
+                </div>
+                    
+                </div>
+            </div>
+        </section>
+
+
+        <section class="area-ofertas limita-largura">
+            
+            <h3>Ofertas</h3>
+            <h4>Com ate <span>50%</span> de desconto.</h4>
+
+            <div class="img-ofertas">
+                <figure class="imagem-destaque">
+                   <img src="imagens/rio.jpg" alt="Rio de janeiro">
+                   <figcaption>Rio de janeiro</figcaption>
+                </figure>
+                
+                <div class="quatro-imagens">
+                    <figure>
+                        <img src="imagens/manaus.jpg" alt="Manaus">
+                        <figcaption>Manaus</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/saopaulo.jpg" alt="Sao paulo">
+                        <figcaption>São Paulo</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/niteroi.jpg" alt="Rio de janeiro">
+                        <figcaption>Rio de Janeiro</figcaption>
+                    </figure>
+                    <figure>
+                        <img src="imagens/maranhao.jpg" alt="Maranhao">
+                        <figcaption>Maranhão</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        
+        <section class="area-anuncios limita-largura">
+            <h3>Explore a Natureza</h3>
+            <h4>Viaje conosco e veja o melhor que a natureza tem a oferecer.</h4>
+
+            <div class="anuncios-img">
+
+                <div class="anuncio-card">
+                    <img src="imagens/lencol.jpg" alt="Lencol">
+                    <div class="card">
+                        <h5>Lençois Maranhenses, Brasil</h5>
+                        <p>Ida e volta a partir de R$79</p>
+                    </div>
+                </div>
+
+                <div class="anuncio-card">
+                    <img src="imagens/goias.jpg" alt="Goias">
+                    <div class="card">
+                        <h5>Cachoeira Santa Bárbara, Brasil</h5>
+                        <p>Ida e volta por R$139</p>
+                    </div>
+                </div>
+            
+            </div>
+        
+        </section>
+    
+    </main>
+
+
+    <footer>
+        <div class="rodape limita-largura">
+            <div class="rodape-area">
+                <h3>Contato</h3>
+                
+                <div>
+                    <img src="imagens/local.png">
+                    <span>Rio de Janeiro, RJ</span>
+                </div>
+
+                <div>
+                    <img src="imagens/telefone.png">
+                    <span>Telefone: (21) 9999-9999</span>
+                </div>
+
+                <div class="contato">
+                    <img src="imagens/email.png">
+                    <span>Email: contato@agencia.com.br</span>
+                </div>
+            </div>
+
+            <div class="rodape-area">
+                <h3>Nossas Redes Sociais</h3>
+
+                <div>
+                    <img src="imagens/fb.png">
+                    <span>/AgenciaDeViagem</span>
+                </div>
+
+                <div>
+                    <img src="imagens/ig.png">
+                    <span>@AgenciaDeViagem</span>
+                </div>
+
+                <div>
+                    <img src="imagens/tt.png">
+                    <span>@AgenciaDeViagem</span>
+                </div>
+            </div>
+          
+        </div>
+    </footer>
+</body>
+</html>

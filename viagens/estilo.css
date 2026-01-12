@@ -1,0 +1,403 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Raleway',  sans-serif;
+    background-color: #80808029;
+}
+
+/* TOPO DA PÁGINA */
+header {
+    width: 100%;
+    height: 55px;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+}
+
+.container-topo {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items:  center;
+    justify-content: center;
+}
+
+.limita-largura {
+    max-width: 1024px;
+}
+
+.container-topo img {
+    width: 32px;
+    height: 32px;
+}
+
+.container-topo p {
+    font-size: 24px;
+    color: #5d15d1;
+    margin: 0 0 0 10px;
+}
+/*Finalizado*/
+
+/*Area formulario*/
+
+.area-formulario {
+    width: 100%;
+    height: 825px;
+    background-image: url("imagens/bahia.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.topo-formulario {
+    width: 100%;
+    background-color: #5d15d1;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.topo-formulario img {
+    width: 20px;
+    height: 20px;
+    rotate: -55deg;
+    
+}
+.topo-formulario h1 {
+    font-size: 14px;
+    color: #fff;
+    margin-left: 5px ;
+}
+
+.container-formulario {
+    margin: auto;
+    width: 100%;
+    height: auto;
+    padding-top: 50px ;
+}
+
+
+.conteudo-formulario {
+    width: 100%;
+    background-color: #fff;
+    padding: 30px 20px 25px 25px;
+    box-sizing: border-box;
+}
+h2 {
+    font-size: 22px;
+    margin-bottom: 24px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 16px;
+    
+}
+label span {
+    font-weight: bolder;
+}
+input, select {
+    width: 100%;
+    height: 32px;
+    margin: 10px 0 10px 0;
+    padding-left: 5px;
+}
+.formulario-campo-duplo, .container-selecao {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    
+}
+.campo-duplo select{
+    padding-left: 3px;
+}
+.campo-duplo {
+    width: calc(50% - 10px);
+
+}
+
+
+.container-selecao div {
+    display: flex;
+    width: 120px;
+    align-items: center;
+}
+.container-selecao div input {
+    width: 15px;
+}
+.container-selecao div label {
+    margin-left: 8px;
+}
+
+button {
+    width: 160px;
+    height: 32px;
+
+    background-color: #5d15d1;
+    color: #fff;
+    font-size: 16px;
+    border: none;
+    margin-top: 12px;
+    cursor: pointer;
+}
+/*Finalizado*/
+
+/*Area ofertas*/
+
+.area-ofertas, .area-anuncios  {
+    width: 100%;
+    height: auto;
+    margin: 32px auto 0 auto;
+}
+h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+h4 {
+    font-size: 16px;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+.area-ofertas span {
+    font-weight: bolder;
+}
+
+.img-ofertas {
+    width: 100%;
+    height: 375px;
+    display: flex;
+    gap: 20px;
+}
+.imagem-destaque {
+    position: relative;
+    width: calc(50% - 10px);
+    height: 100%;
+}
+
+.quatro-imagens {
+    width: calc(50% - 10px);
+    height: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.quatro-imagens figure {
+    position: relative;
+    width: calc(50% - 10px);
+    height: calc(50% - 10px);
+    margin: 0 6px;
+}
+.imagem-destaque img, .quatro-imagens img {
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.imagem-destaque figcaption, .quatro-imagens figcaption {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+    width: 100%;
+    background-color: rgb(0 0 0 / 50%);
+    font-size: 17px;
+    color: #fff;
+    padding: 5px 10px ;
+    box-sizing: border-box; 
+}
+/*FINALIZADO*/
+
+/*Area anuncios*/
+.anuncios-img {
+    width: 100%;
+    height: auto;
+
+    display: flex;
+    gap: 30px;
+}
+
+.anuncio-card {
+    width: calc(50% - 10px);
+    height: 100%;
+}
+
+.anuncio-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card {
+    width: 100%;
+    padding: 20px;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+.card h5 {
+    font-size: 16px; 
+}
+.card p {
+    color: grey;
+    font-size: 14px;
+    margin-top: 15px;
+}
+/*Finalizado*/
+
+/*rodape*/
+
+footer {
+    width: 100%;
+    background-color: #5d15d1;
+    margin-top: 32px;
+}
+.rodape {
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.rodape-area {
+    margin: 15px 0 15px 0;
+}
+
+
+.rodape-area h3 {
+    color: #fff;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+.rodape-area div {
+    display: flex;
+    align-items: center;
+    margin: 5px 0 5px 0;
+}
+.rodape-area div img {
+    width: 18px;
+}
+.rodape-area div span {
+    color: #fff;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+
+@media (max-width: 540px) {
+    .limita-largura {
+        width: 90%;
+    }
+    button {
+        width: 100%;
+    }
+    .area-formulario {
+        height: auto;
+        padding-bottom: 50px;
+    }
+    .formulario-campo-duplo {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+    }
+
+    .container-selecao {
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+    }
+    .img-ofertas {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+    .quatro-imagens {
+        width: 100%;
+    }
+    .img-ofertas figure {
+        width: 100%;
+        height: 225px;
+        margin-top: 15px;
+    }
+
+    .anuncios-img {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .anuncio-card {
+        width: 100%;
+        margin-top: 15px;
+    }
+    .rodape {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+       
+    }
+    .rodape-area {
+        width: 250px;
+    }
+    .campo-duplo input, .campo-duplo select {
+        width: 210%;
+    }
+   
+}
+
+@media (min-width: 541px) and (max-width: 768px) {
+    .limita-largura {
+        width: 90%;
+    }
+    button {
+        width: 100%;
+    }
+    .img-ofertas {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+    .quatro-imagens {
+        width: 100%;
+    }
+    .img-ofertas figure {
+        width: 100%;
+        height: 225px;
+        margin-top: 15px;
+    }
+
+    .anuncios-img {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .anuncio-card {
+        width: 100%;
+        margin-top: 15px;
+    }
+    .rodape {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+       
+    }
+    .rodape-area {
+        width: 250px;
+    }
+}
+
+@media screen and (min-width: 769px) and (max-width: 1100px) {
+    .limita-largura {
+        width: 90%;
+    }
+}
+
+@media  screen and (min-width: 1101px) {
+    
+}
